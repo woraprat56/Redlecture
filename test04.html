@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Test04</title>
+  <style>
+    .card{
+      border: 2px solid #6666CC;
+      border-radius: 10px;
+      padding: 5px;
+      text-align: center;
+      margin: 10px;
+      /* กำหนด margin เลยไม่ต้อง กำหนด gap เพราะทำให้เว้นช่องไว้เเล้ว */
+    }
+    /* มือถือ */
+    @media screen and (max-width: 768px) {
+      .iotsau{
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto auto auto;
+        grid-template-areas:
+          "card01"
+          "card02"
+          "card03"
+          "card04";
+      }
+    }
+    /* แท็ปเล็ต */
+    @media screen and (min-width: 769px) and (max-width: 1270px) {
+      .iotsau{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto auto;
+        grid-template-areas:
+          "card01 card02"
+          "card03 card04";
+      }
+    }
+    /* Pc */
+    @media screen and (min-width: 1280px) {
+      .iotsau{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        grid-template-rows: auto;
+        grid-template-areas:
+          "card01 card02 card03 card04";
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="iotsau">
+    <div class="card" style="grid-area:card01">
+      <img src="https://picsum.photos/200" alt="img1">
+      <h2>Card Title 1</h2>
+      <p>This is a description for card 1.</p>
+    </div>
+    <div class="card" style="grid-area:card02">
+      <img src="https://picsum.photos/201" alt="img2">
+      <h2>Card Title 2</h2>
+      <p>This is a description for card 1.</p>
+    </div>
+    <div class="card" style="grid-area:card03">
+      <img src="https://picsum.photos/202" alt="img3">
+      <h2>Card Title 3</h2>
+      <p>This is a description for card 1.</p>
+    </div>
+    <div class="card" style="grid-area:card04">
+      <img src="https://picsum.photos/203" alt="img4">
+      <h2>Card Title 4</h2>
+      <p>This is a description for card 1.</p>
+    </div>
+  </div>
+</body>
+</html>
